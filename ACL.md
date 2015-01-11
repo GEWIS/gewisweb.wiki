@@ -31,7 +31,6 @@ Voorbeeld
 ------------
 
 ```php
-<?php
 // in the service definition
 'decision_acl' => function ($sm) {
     $acl = $sm->get('acl');
@@ -57,7 +56,6 @@ Gebruik
 In de basis, werkt het checken van rechten op de volgende manier:
 
 ```php
-<?php
 // obtain the ACL for this module
 $acl = $sm->get('decision_acl');
 
@@ -89,7 +87,6 @@ De `AbstractAclService` heeft een `isAllowed()` methode, waar je in de basis all
 #### Voorbeeld
 
 ```php
-<?php
 // check of de huidige gebruiker de 'view' privilege heeft op de resource
 $this->isAllowed('view');
 
