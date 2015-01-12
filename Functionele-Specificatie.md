@@ -355,7 +355,7 @@ Foto's
 ======
 Auteur: Mike van Drunen
 
-Het fotogedeelte van de GEWIS-site bevat een hiÃ«rarchische structuur voor de fotoâ€™s in de vorm van fotoalbums. Hierbij wordt onderscheid gemaakt tussen de root en albums. In de root kunnen geen fotoâ€™s geplaatst worden, alleen albums. Het zou onoverzichtelijk worden als er fotoâ€™s in de root zouden staan. In albums kunnen zowel fotoâ€™s als subalbums geplaatst worden. De fotoâ€™s en subalbums worden dan apart gegroepeerd.
+Het fotogedeelte van de GEWIS-site bevat een hiÃ«rarchische structuur voor de foto's in de vorm van fotoalbums. Hierbij wordt onderscheid gemaakt tussen de root en albums. In de root kunnen geen foto's geplaatst worden, alleen albums. Het zou onoverzichtelijk worden als er foto's in de root zouden staan. In albums kunnen zowel foto's als subalbums geplaatst worden. De foto's en subalbums worden dan apart gegroepeerd.
 
 Het fotogedeelte bevat de volgende onderdelen:
 
@@ -367,40 +367,40 @@ Het fotogedeelte bevat de volgende onderdelen:
 
 Albums
 ------
-Albums moeten een afbeelding of een compositie van afbeeldingen (nader te bepalen) als icoon hebben. Bij het album moeten de volgende gegevens beschikbaar zijn: *titel, auteur, periode waarin de fotoâ€™s genomen zijn* en *het aantal fotoâ€™s in het album of in de subalbums*. Verder bevat een album onbeperkt aantal subalbums of een onbeperkt aantal fotoâ€™s.
+Albums moeten een compositie van afbeeldingen als icoon hebben. Bij het album moeten de volgende gegevens beschikbaar zijn: *titel, auteur, periode waarin de foto's genomen zijn* en *het aantal foto's in het album of in de subalbums*. Verder bevat een album onbeperkt aantal subalbums of een onbeperkt aantal foto's.
 
-Fotoâ€™s
+Foto's
 ------
 
-Fotoâ€™s worden in miniatuur weergegeven in albums. Ze worden van links naar rechts weergegeven waarbij deze oplopend op datum/tijd gesorteerd worden. Door op een miniatuur te klikken wordt de volledige foto weergegeven. Hierbij worden naast de titel, filename, auteur ook gegevens van de camera weergegeven zoals sluitersnelheid etc. De metadata is alleen toegankelijk voor ingelogde gebruikers. Er moet een link weergegeven worden waar de hoge resolutie foto weergegeven wordt.
+Foto's worden in miniatuur weergegeven in albums. Ze worden van links naar rechts weergegeven waarbij deze oplopend op datum/tijd gesorteerd worden. Door op een miniatuur te klikken wordt de volledige foto weergegeven. Hierbij worden naast de titel, auteur ook gegevens van de camera weergegeven zoals sluitersnelheid etc. De metadata is alleen toegankelijk voor ingelogde gebruikers. Er moet een link weergegeven worden waar de hoge resolutie foto weergegeven wordt.
 
 Tags
 ----
 
-In fotoâ€™s kunnen GEWIS-leden getagd worden (al dan niet automatisch). Er zal bij de foto tekstueel weergegeven worden wie er getagd zijn in een foto. Klikken op de naam zal leiden naar een overzicht van alle fotoâ€™s waar de betreffende persoon in getagd is. De tag moet verwijderd kunnen worden door het betreffende lid, een admin of bestuurder.
+In foto's kunnen GEWIS-leden getagd worden (al dan niet automatisch). Er zal bij de foto tekstueel weergegeven worden wie er getagd zijn in een foto. Klikken op de naam zal leiden naar een overzicht van alle foto's waar de betreffende persoon in getagd is. De tag moet verwijderd kunnen worden door het betreffende lid, een admin of bestuurder.
 
 Uploaden
 --------
 
-De hiÃ«rarchie van de foto-directory is als volgt: de root directory bevat geen bestanden maar alleen subdirectoryâ€™s (de albums). Subdirectoryâ€™s hebben bestanden (de fotoâ€™s) of meer subdirectoryâ€™s (subalbums). Fotoâ€™s die rechtstreeks in de foto-directory geplaatst worden moeten â€˜ontdektâ€™ worden door de website en aan de database toegevoegd worden: fotoâ€™s worden door iemand met FTP toegang in de juiste subdirectory van de foto root geplaatst. Vervolgens wordt er via de website een script gedraaid (i.e. script/cronjob) dat alle fotoâ€™s in de foto root en subdirectoryâ€™s indexeert in de database. Hierbij moet automatisch de metadata van de foto opgenomen worden in de database. Tevens moet er een interface zijn voor geautoriseerde accounts om fotoâ€™s per album te uploaden naar de website.
+Bestuurders kunnen nieuwe foto-albums aan de website toevoegen, en nieuwe foto's uploaden voor bestaande albums. Bij het uploaden van een album, kan er gekozen worden om deze foto's uit een directory op de server te halen.
 
 Beheer
 ------
 
-Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly fotoâ€™s kunnen toevoegen aan een album, fotoâ€™s verwijderen uit een album en metadata kunnen aanpassen. Op het album/foto icoontje worden kleine icoontjes weergegeven voor: verwijderen en bewerken. Na het klikken op verwijderen zal een bevestiging gevraagd worden voor het verwijderen van een foto of album. Na het klikken op bewerken zal een formulier weergegeven worden waarbij het volgende aangepast kan worden:
+Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album en metadata kunnen aanpassen. Op het album/foto icoontje worden kleine icoontjes weergegeven voor: verwijderen en bewerken. Na het klikken op verwijderen zal een bevestiging gevraagd worden voor het verwijderen van een foto of album. Na het klikken op bewerken zal een formulier weergegeven worden waarbij het volgende aangepast kan worden:
 
 - In het geval van een album:
   - Titel
   - Auteur
-  - Periode waarin de fotoâ€™s genomen zijn
+  - Periode waarin de foto's genomen zijn
   - Coverfoto
-- In het geval van fotoâ€™s:
+- In het geval van foto's:
   - Titel
   - Filename
   - Auteur
   - Metadata
 
-Het toevoegen van een album zal gebeuren door middel van een icoontje. Door op het icoontje te klikken zal een formulier weergegeven worden waarin gevraagd wordt om titel en auteur van het album. Na op volgende te klikken kunnen fotoâ€™s geÃ¼pload worden. Er kunnen meerdere fotoâ€™s tegelijkertijd geselecteerd worden om geÃ¼pload te worden. Voor het maximum tegelijkertijd te uploaden fotoâ€™s moeten we kijken nog wat haalbaar is. De volgende stap is de datumrange van de fotoâ€™s aangeven. Default zal zijn van het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden op het formulier. Volgende stap is het selecteren van een coverfoto: een van de geÃ¼ploade fotoâ€™s kiezen of Ã©Ã©n coverfoto (bijvoorbeeld een logo of groepsfoto e.d.) uploaden.
+Het toevoegen van een album zal gebeuren door middel van een icoontje. Door op het icoontje te klikken zal een formulier weergegeven worden waarin gevraagd wordt om titel en auteur van het album. Na op volgende te klikken kunnen foto's geÃ¼pload worden. Er kunnen meerdere foto's tegelijkertijd geselecteerd worden om geÃ¼pload te worden. Voor het maximum tegelijkertijd te uploaden foto's moeten we kijken nog wat haalbaar is. De volgende stap is de datumrange van de foto's aangeven. Default zal zijn van het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden op het formulier. Volgende stap is het selecteren van een coverfoto: een van de geÃ¼ploade foto's kiezen of Ã©Ã©n coverfoto (bijvoorbeeld een logo of groepsfoto e.d.) uploaden.
 
 Besluitendatabase
 =================
@@ -452,7 +452,7 @@ De activiteitenkalender van GEWIS is een lijst van activiteiten die voor GEWIS l
 
 Belangrijke onderdelen:
 
-- GEWISâ€™ers kunnen de activiteiten kalender bekijken
+- GEWIS'ers kunnen de activiteiten kalender bekijken
 - Activiteit eigenschappen (inschrijflijst, kosten, plaats, datum)
 - De activiteiten kunnen worden aangemaakt door organen GEWIS
 - Activiteiten kunnen worden gewijzigd door de organiserende partij
@@ -461,7 +461,7 @@ Belangrijke onderdelen:
  
 Activiteiten kalender bekijken
 ------------------------------
-Activiteiten vormen een belangrijk onderdeel van GEWIS en zal een van de hoofdredenen zijn waarom normale GEWISâ€™ers naar de site zullen gaan. Hierdoor zal het belangrijk zijn dat de activiteitenkalender goed zichtbaar is op de site dan wel snel vindbaar is. In deze lijst kan je denken aan een opsomming van activiteiten met details hiervan.
+Activiteiten vormen een belangrijk onderdeel van GEWIS en zal een van de hoofdredenen zijn waarom normale GEWIS'ers naar de site zullen gaan. Hierdoor zal het belangrijk zijn dat de activiteitenkalender goed zichtbaar is op de site dan wel snel vindbaar is. In deze lijst kan je denken aan een opsomming van activiteiten met details hiervan.
 
 Activiteit eigenschappen
 ------------------------
