@@ -400,7 +400,7 @@ Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten o
   - Auteur
   - Metadata
 
-Het toevoegen van een album zal gebeuren door middel van een icoontje. Door op het icoontje te klikken zal een formulier weergegeven worden waarin gevraagd wordt om titel en auteur van het album. Na op volgende te klikken kunnen foto's geÃ¼pload worden. Er kunnen meerdere foto's tegelijkertijd geselecteerd worden om geÃ¼pload te worden. Voor het maximum tegelijkertijd te uploaden foto's moeten we kijken nog wat haalbaar is. De volgende stap is de datumrange van de foto's aangeven. Default zal zijn van het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden op het formulier. Volgende stap is het selecteren van een coverfoto: een van de geÃ¼ploade foto's kiezen of Ã©Ã©n coverfoto (bijvoorbeeld een logo of groepsfoto e.d.) uploaden.
+Het toevoegen van een album zal gebeuren door middel van een icoontje. Door op het icoontje te klikken zal een formulier weergegeven worden waarin gevraagd wordt om titel en auteur van het album. Na op volgende te klikken kunnen foto's geupload worden. Er kunnen meerdere foto's tegelijkertijd geselecteerd worden om geupload te worden. Voor het maximum tegelijkertijd te uploaden foto's moeten we kijken nog wat haalbaar is. De volgende stap is de datumrange van de foto's aangeven. Default zal zijn van het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden op het formulier. Volgende stap is het selecteren van een coverfoto: een van de geuploade foto's kiezen of een coverfoto (bijvoorbeeld een logo of groepsfoto e.d.) uploaden.
 
 Besluitendatabase
 =================
