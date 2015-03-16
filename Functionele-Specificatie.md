@@ -377,7 +377,7 @@ Foto's worden in miniatuur weergegeven in albums. Ze worden van links naar recht
 Tags
 ----
 
-In foto's kunnen GEWIS-leden getagd worden (al dan niet automatisch). Er zal bij de foto tekstueel weergegeven worden wie er getagd zijn in een foto. Klikken op de naam zal leiden naar een overzicht van alle foto's waar de betreffende persoon in getagd is. De tag moet verwijderd kunnen worden door het betreffende lid, een admin of bestuurder.
+In foto's kunnen GEWIS-leden getagd worden. Waar mogelijk zullen gezichten herkend worden in foto's en kunnen tags bij een gezicht toegevoegd worden. Er zal bij de foto tekstueel weergegeven worden wie er getagd zijn in een foto. Klikken op de naam zal leiden naar een overzicht van alle foto's waar de betreffende persoon in getagd is. De tag moet verwijderd kunnen worden door het betreffende lid, een admin of bestuurder.
 
 Uploaden
 --------
@@ -387,7 +387,7 @@ Bestuurders kunnen nieuwe foto-albums aan de website toevoegen, en nieuwe foto's
 Beheer
 ------
 
-Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album en metadata kunnen aanpassen. Op het album/foto icoontje worden kleine icoontjes weergegeven voor: verwijderen en bewerken. Na het klikken op verwijderen zal een bevestiging gevraagd worden voor het verwijderen van een foto of album. Na het klikken op bewerken zal een formulier weergegeven worden waarbij het volgende aangepast kan worden:
+Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album, foto's en albums verplaatsen naar andere albums, tags beheren en album namen kunnen aanpassen. Albums worden op een overzichtelijke manier weergegeven zodat gemakkelijk een album of sub-album geselecteerd kan worden. Na het selecteren van een album zullen de sub-albums en foto's van het betreffende album worden weergegeven met icoontjes. Op het album/foto icoontje wordt een selectie vakje weergegeven waarmee meerder foto's of albums tegelijkertijd geselecteerd kunnen worden. Vervolgens kunnen meerdere foto's albums tegelijkertijd verwijderd of verplaatst worden. Door te klikken op het icoon van een foto kunnen de details van een foto/album bekeken/bewerkt worden. Na het klikken op verwijderen zal een bevestiging gevraagd worden voor het verwijderen van een foto of album. Na het klikken op bewerken zal een formulier weergegeven worden waarbij het volgende aangepast kan worden:
 
 - In het geval van een album:
   - Titel
@@ -400,7 +400,7 @@ Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten o
   - Auteur
   - Metadata
 
-Het toevoegen van een album zal gebeuren door middel van een icoontje. Door op het icoontje te klikken zal een formulier weergegeven worden waarin gevraagd wordt om titel en auteur van het album. Na op volgende te klikken kunnen foto's geupload worden. Er kunnen meerdere foto's tegelijkertijd geselecteerd worden om geupload te worden. Voor het maximum tegelijkertijd te uploaden foto's moeten we kijken nog wat haalbaar is. De volgende stap is de datumrange van de foto's aangeven. Default zal zijn van het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden op het formulier. Volgende stap is het selecteren van een coverfoto: een van de geuploade foto's kiezen of een coverfoto (bijvoorbeeld een logo of groepsfoto e.d.) uploaden.
+Het toevoegen toevoegen van een album gebeurt door op een knop te klikken in het album overzicht. Als er op dat moment al een album wordt weergegeven zal er een sub-album daarvan aangemaakt worden. Bij het aanmaken van het album kan een naam gekozen worden. Vervolgens kunnen aan het nieuwe album foto's toegevoegd worden. Dit kan door foto's te uploaden of door foto's te importeren vanaf een opgegeven pad of de server. De datum range wordt automatisch ingesteld op het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden. Een cover foto voor het album wordt automatisch gegenereerd in de vorm van een compositie van meerdere willekeurige foto's uit het album of subalbums daarvan. Er is altijd een mogelijkheid om een nieuwe cover foto te genereren met andere foto's.
 
 Besluitendatabase
 =================
