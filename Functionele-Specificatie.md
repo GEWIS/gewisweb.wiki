@@ -317,13 +317,13 @@ Belangrijke onderdelen:
 - Opsomming van vacatures van dit bedrijf
 - Informatie over wat voor type sollicitant dit bedrijf zoekt, loopbaanontwikkeling en mogelijkheden tot afstuderen
 - Banners van bedrijven op andere plaatsen op de site
-- Management van webpakketten door bestuursleden
+- Management van webpakketten door bestuursleden (met interface)
 - Bedrijf 'in the spotlight'
-
+- Facaturebank
 Introductie van bedrijf/logo
 ----------------------------
 
-Informatie over achtergrond van het bedrijf, korte geschiedenis, recente gebeurtenissen die relevant zijn. Logo van het bedrijf waaruit in Ã©Ã©n oogopslag de herkenbaarheid aanwezig is, zodat men snel door de lijst kan scrollen. Eventueel referenties van studenten die al in het verleden met dit bedrijf gewerkt hebben.
+Informatie over achtergrond van het bedrijf, korte geschiedenis, recente gebeurtenissen die relevant zijn. Dit alles in markdown. Tabellen moeten hierin mogelijk zijn. Logo van het bedrijf waaruit in Ã©Ã©n oogopslag de herkenbaarheid aanwezig is, zodat men snel door de lijst kan scrollen. Eventueel referenties/recenties van studenten die al in het verleden met dit bedrijf gewerkt hebben.
 
 Contactgegevens
 ---------------
@@ -349,7 +349,11 @@ De functionaris PR (en eventueel andere bestuursleden) kan bedrijven die een web
 
 Bedrijf 'in the spotlight'
 --------------------------
-Per tijdvak (bijvoorbeeld week/maand etc.) 1 specifiek bedrijf in de spotlight zetten door grote banner bovenaan de bedrijvenpagina, met een of meerdere recenties van studenten die eerder in contact zijn geweest met dit bedrijf.
+Per tijdvak (bijvoorbeeld week/maand etc.) 1 specifiek bedrijf in de spotlight zetten door grote banner bovenaan de bedrijvenpagina, met een of meerdere referenties/recenties van studenten die eerder in contact zijn geweest met dit bedrijf.
+
+Vacaturebank
+------------
+Het moet ook mogelijk zijn om alle vacatures van alle bedrijven in Ã©Ã©n lijst. Hier moeten ook bedrijven zonder profiel, maar met een webpakket in kunnen staan. Op het moment dat het paket verlopen is worden de vacatures ook hier niet zichtbaar. 
 
 Foto's
 ======
