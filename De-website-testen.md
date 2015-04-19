@@ -1,3 +1,4 @@
+# Test data
 Om de website makkelijk te kunnen testen is het handig om test data in de database te hebben. Deze test data kan gegenereerd worden met het `gentestdata.php` script dat [hier](https://github.com/jszanto/gewisweb-test-data/tree/master) te vinden is. Het gebruik hiervan gaat als volgt:
 
 1. Clone de git repo
@@ -13,3 +14,17 @@ Alle gegenereerde gebruikers hebben het wachtwoord `password` om mee in te logge
 
 ### Company
 Op dit moment worden er enkel bedrijven en vacatures gegenereerd.
+
+# Modules testen
+
+### Activity
+Url: `/activity`
+### Company
+Url: `/company`
+### Education
+Url: `/education`
+### Photo
+Url: `/photo`
+Admin: `/admin/photo`
+### User
+Url: `/`
