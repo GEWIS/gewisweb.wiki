@@ -1,12 +1,15 @@
-Deze pagina is bestemd om uitleg te geven over hoe verschillende modules functioneel getest kunnen worden.
+Om de website makkelijk te kunnen testen is het handig om test data in de database te hebben. Deze test data kan gegenereerd worden met het `gentestdata.php` script dat [hier](https://github.com/jszanto/gewisweb-test-data/tree/master) te vinden is. Het gebruik hiervan gaat als volgt:
 
-## Activity		
-## Company	
-## Decision
-## Education
-## Photo
-Een SQL dump met veel random data is te vinden op: https://gist.github.com/jszanto/bc78068f1dcce87541a2
+1. Clone de git repo
+2. Voer `gentestdata.php module_name` uit, waarbij module_name de naam is van de module waarvoor je test data wil genereren (op dit moment kan dat voor Company, Education, Photo en User andere modules zullen toegevoegd worden zodra te code daarvoor beschikbaar is in gewisweb/master)
+3. Er zal een lange reeks SQL queries als output verschijnen, importeer deze in de database.
 
-De foto bestanden ontbreken echter, maar de module kan getest worden zonder foto bestanden. 
-Een folder kan worden geimporteerd op: http://gewisweb.dev/admin/photo/album/import . Vul een valid album id (1 werkt meestal) in in het eerste veld en een valid pad naar de album in het tweede veld. Zorg wel dat alle foto's voldoende EXIF data hebben. (gebruik bv. foto's van de huidige GEWIS site)
-## User
+Voor een aantal modules zijn er wat bijzonderheden:
+### Photo
+Behalve een SQL dump wordt er ook een map genaamd `photo` gegenereerd, deze bevat de foto bestanden en moet geplaatst worden in `public/data/`. Verder worden er voor albums geen covers gegenereerd, deze kunnen echter vanaf [`47e819b`](https://github.com/jszanto/gewisweb/commit/47e819bb2964409f35178132d23f04f83f52d7b9) gewoon in de admin interface gegenereerd worden.
+
+### User
+Alle gegenereerde gebruikers hebben het wachtwoord `password` om mee in te loggen.
+
+### Company
+Op dit moment worden er enkel bedrijven en vacatures gegenereerd.
