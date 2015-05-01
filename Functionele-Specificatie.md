@@ -353,7 +353,13 @@ Per tijdvak (bijvoorbeeld week/maand etc.) 1 specifiek bedrijf in de spotlight z
 
 Vacaturebank
 ------------
-Het moet ook mogelijk zijn om alle vacatures van alle bedrijven in Ã©Ã©n lijst. Hier moeten ook bedrijven zonder profiel, maar met een webpakket in kunnen staan. Op het moment dat het paket verlopen is worden de vacatures ook hier niet zichtbaar. 
+Het moet ook mogelijk zijn om alle vacatures van alle bedrijven in 1 lijst. Hier moeten ook bedrijven zonder profiel, maar met een webpakket in kunnen staan. Op het moment dat het pakket verlopen is worden de vacatures ook hier niet zichtbaar. 
+Vacatures zijn gecategoriseerd in drie categorieën:
+1. Bijbaan
+2. Afstudeerproject / stage
+3. Na je studie
+
+Vacatures moeten door externe instellingen kunnen worden ingezonden. Iemand met bestuursrechten moet deze vacatures kunnen accepteren.
 
 Foto's
 ======
