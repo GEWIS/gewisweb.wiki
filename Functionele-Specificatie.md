@@ -359,7 +359,13 @@ Vacatures zijn gecategoriseerd in drie categorieën:
 2. Afstudeerproject / stage
 3. Na je studie
 
+Inzenden vacatures
+------------------
 Vacatures moeten door externe instellingen kunnen worden ingezonden. Iemand met bestuursrechten moet deze vacatures kunnen accepteren.
+
+Administratie interface
+-----------------------
+Bestuursleden kunnen via een admin interface vacatures accepteren, plaatsen, aanpassen en wissen.
 
 Foto's
 ======
