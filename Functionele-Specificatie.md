@@ -398,23 +398,21 @@ In foto's kunnen GEWIS-leden getagd worden. Waar mogelijk zullen gezichten herke
 Uploaden
 --------
 
-Bestuurders kunnen nieuwe foto-albums aan de website toevoegen, en nieuwe foto's uploaden voor bestaande albums. Bij het uploaden van een album, kan er gekozen worden om deze foto's uit een directory op de server te halen.
+Bestuurders kunnen nieuwe foto-albums aan de website toevoegen, en nieuwe foto's uploaden voor bestaande albums. Bij het toevoegen van foto's, kan er gekozen worden om deze foto's uit een directory op de server te halen of om deze te uploaden.
 
 Beheer
 ------
 
-Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album, foto's en albums verplaatsen naar andere albums, tags beheren en album namen kunnen aanpassen. Albums worden op een overzichtelijke manier weergegeven zodat gemakkelijk een album of sub-album geselecteerd kan worden. Na het selecteren van een album zullen de sub-albums en foto's van het betreffende album worden weergegeven met icoontjes. Op het album/foto icoontje wordt een selectie vakje weergegeven waarmee meerder foto's of albums tegelijkertijd geselecteerd kunnen worden. Vervolgens kunnen meerdere foto's albums tegelijkertijd verwijderd of verplaatst worden. Door te klikken op het icoon van een foto kunnen de details van een foto/album bekeken/bewerkt worden. Na het klikken op verwijderen zal een bevestiging gevraagd worden voor het verwijderen van een foto of album. Na het klikken op bewerken zal een formulier weergegeven worden waarbij het volgende aangepast kan worden:
+Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album, foto's en albums verplaatsen naar andere albums, tags beheren en album namen kunnen aanpassen. Albums worden op een overzichtelijke manier weergegeven zodat gemakkelijk een album of sub-album geselecteerd kan worden. Na het selecteren van een album zullen de sub-albums en foto's van het betreffende album worden weergegeven. Verder zullen er knoppen verschijnen om verschillende operaties uit te voeren op een album. Hierbij zullen er knoppen zijn voor de volgende functies:
+-Album bewerken
+-Photo's toevoegen
+-Album verplaatsen (in het geval van een sub-album)
+-Een nieuwe cover photo genereren
+-Album verwijderen
 
-- In het geval van een album:
-  - Titel
-  - Auteur
-  - Periode waarin de foto's genomen zijn
-  - Coverfoto
-- In het geval van foto's:
-  - Titel
-  - Filename
-  - Auteur
-  - Metadata
+Op alle foto icoontjes wordt een selectie vakje weergegeven waarmee meerder foto's tegelijkertijd geselecteerd kunnen worden. Vervolgens kunnen meerdere foto's tegelijkertijd verwijderd of verplaatst worden. Bij het bewerken van een album kan het volgende worden aangepast: 
+- Titel
+- Periode waarin de foto's genomen zijn
 
 Het toevoegen toevoegen van een album gebeurt door op een knop te klikken in het album overzicht. Als er op dat moment al een album wordt weergegeven zal er een sub-album daarvan aangemaakt worden. Bij het aanmaken van het album kan een naam gekozen worden. Vervolgens kunnen aan het nieuwe album foto's toegevoegd worden. Dit kan door foto's te uploaden of door foto's te importeren vanaf een opgegeven pad of de server. De datum range wordt automatisch ingesteld op het moment van de eerste foto tot het moment van de laatste foto, maar dit kan aangepast worden. Een cover foto voor het album wordt automatisch gegenereerd in de vorm van een compositie van meerdere willekeurige foto's uit het album of subalbums daarvan. Er is altijd een mogelijkheid om een nieuwe cover foto te genereren met andere foto's.
 
