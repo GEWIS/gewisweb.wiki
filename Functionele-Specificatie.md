@@ -404,11 +404,11 @@ Beheer
 ------
 
 Geautoriseerde accounts (GEFLITST, aangewezen persoon van bestuur, WEB) moeten on-the-fly foto's kunnen toevoegen aan een album, foto's verwijderen uit een album, foto's en albums verplaatsen naar andere albums, tags beheren en album namen kunnen aanpassen. Albums worden op een overzichtelijke manier weergegeven zodat gemakkelijk een album of sub-album geselecteerd kan worden. Na het selecteren van een album zullen de sub-albums en foto's van het betreffende album worden weergegeven. Verder zullen er knoppen verschijnen om verschillende operaties uit te voeren op een album. Hierbij zullen er knoppen zijn voor de volgende functies:
--Album bewerken
--Photo's toevoegen
--Album verplaatsen (in het geval van een sub-album)
--Een nieuwe cover photo genereren
--Album verwijderen
+- Album bewerken
+- Photo's toevoegen
+- Album verplaatsen (in het geval van een sub-album)
+- Een nieuwe cover photo genereren
+- Album verwijderen
 
 Op alle foto icoontjes wordt een selectie vakje weergegeven waarmee meerder foto's tegelijkertijd geselecteerd kunnen worden. Vervolgens kunnen meerdere foto's tegelijkertijd verwijderd of verplaatst worden. Bij het bewerken van een album kan het volgende worden aangepast: 
 - Titel
