@@ -120,7 +120,14 @@ In sommige gevallen wil je een gebruiker niet toestaan om alle data te bekijken.
 
 Oftewel, in de Service waar je de data ophaalt, kun je besluiten om niet alle data terug te sturen.
 
-Verdere aanraders
+ACL in views
 -----------------------
 
-Verder kan het ooit handig zijn om dit (ook) in de view te checken. Hier is geen specifieke functionaliteit voor ingebouwd (wordt misschien later nog wel gedaan).
+Soms kan het handig zijn om ACL checks toe te voegen in views. Bijvoorbeeld om te besluiten of een knop moet worden weergegeven of niet. Hierbij is het natuurlijk belangrijk dat er altijd ook een check in de service zit. Laat niets afhangen van de views! ACL checks uitvoeren in de views kan met behulp van de ACL view helper.
+
+#### Voorbeeld
+```php
+if($this->acl('activity_acl')->isAllowed('activity', 'create')) {
+    // Show activity creation button
+}
+```
