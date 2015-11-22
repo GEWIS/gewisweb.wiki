@@ -1,4 +1,4 @@
-Om bestanden op te slaan is er een FileStorage service aanwezig. Alle bestanden die door gebruikers of beheerders geupload worden kunnen hiermee veilig opgeslagen en vervolgens weer gedownload worden. De service kan gebruikt worden door naar de `application_service_storage` te vragen aan de service manager. Vervolgens zijn er twee hoofd functies beschikbaar
+Om bestanden op te slaan is er een FileStorage service aanwezig. Alle bestanden die door gebruikers of beheerders geupload worden kunnen hiermee veilig opgeslagen en vervolgens weer gedownload worden. De service kan gebruikt worden door naar de `application_service_storage` te vragen bij de service manager. Vervolgens zijn er drie hoofd functies beschikbaar
 
 ## Bestanden opslaan
 
