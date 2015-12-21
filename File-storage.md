@@ -11,7 +11,9 @@ Dit kan door `removeFile()` aan te roepen met hetzelfde relatieve pad dat verkre
 ## Bestanden downloaden
 
 Om een bestand als download aan te bieden is het handig om de `downloadFile()` functie te gebruiken. Door deze functie te gebruiken kunnen de nodige ACL checks worden gedaan en kan het bestand een normale krijgen als het opgeslagen wordt. 
+## View helper
 
+Er is ook een view helper voor publieke bestanden, maar die is nog niet gedocumenteerd.
 
 Voor verdere details is het een aanrader om de code zelf te bekijken:
 * [module/Application/src/Application/Service/FileStorage.php](https://github.com/GEWIS/gewisweb/blob/master/module/Application/src/Application/Service/FileStorage.php)
