@@ -21,6 +21,7 @@ Op dit moment worden er enkel bedrijven en vacatures gegenereerd.
 Url: `/activity`
 ### Company
 Url: `/company`
+Admin: `/admin/company`
 ### Education
 Url: `/education`
 ### Photo
