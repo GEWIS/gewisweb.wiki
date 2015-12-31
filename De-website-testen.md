@@ -13,7 +13,7 @@ Behalve een SQL dump wordt er ook een map genaamd `photo` gegenereerd, deze beva
 Alle gegenereerde gebruikers hebben het wachtwoord `password` om mee in te loggen.
 
 ### Company
-Op dit moment worden er enkel bedrijven en vacatures gegenereerd.
+Op dit moment worden er enkel bedrijven en vacatures gegenereerd. Logo's worden niet gegenereerd.
 
 # Modules testen
 
