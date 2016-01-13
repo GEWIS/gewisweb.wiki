@@ -17,4 +17,9 @@ TODO
 
 Activities
 ----------
-TODO
+
+### `/api/activity/list`
+Returns a list with activities.
+
+### `/api/activity/view/:id`
+Returns information about an activity with `id`.
