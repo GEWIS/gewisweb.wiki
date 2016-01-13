@@ -6,7 +6,7 @@ To obtain API access, first ask the web committee for an API token.
 
 Logging in
 ==========
-You don't need to authenticate separately when using an API token. You only need to include a `X-Auth-Token` header in every request.
+You don't need to authenticate separately when using an API token. You only need to include a `X-Auth-Token` header in every request with the token as it's value.
 
 Every API endpoint returns JSON.
 
