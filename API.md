@@ -70,6 +70,3 @@ Returns a list with activities. Example:
     "fields": 0
 }]
 ```
-
-### `/api/activity/view/:id`
-Returns information about an activity with `id`.
