@@ -1,4 +1,3 @@
-# Test data
 Om de website makkelijk te kunnen testen is het handig om test data in de database te hebben. Deze test data kan gegenereerd worden met het `./web testdata` script dat [hier](https://github.com/jszanto/gewisweb-test-data/tree/master) te vinden is. Het gebruik hiervan gaat als volgt:
 
 1. Clone de git repo
