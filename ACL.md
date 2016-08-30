@@ -18,8 +18,12 @@ De volgende roles zijn beschikbaar:
 - `admin`
 - `user`
 - `guest`
+- `active_member`
+- `sosuser`
+- `apiuser`
+- `tueguest`
 
-Waarschijnlijk worden er nog meer roles toegevoegd (zoals `board`, `activemember` en `tueguest`). Dit maakt voor de code niet uit. Wel kan eventueel de configuratie later gewijzigd moeten worden.
+Check voor een up-to-date lijst van rollen altijd even de code.
 
 Standaardrechten
 ---------------------
@@ -131,3 +135,34 @@ if($this->acl('activity_acl')->isAllowed('activity', 'create')) {
     // Show activity creation button
 }
 ```
+Uitgebreide ACL features
+=============
+
+Sinds PR #292 zijn er uitgebreidere rechten mogelijk met de ACL. Met behulp van de database krijgen bestuurders automatisch administrator rechten. En kun je via ACL regels checken of een gebruiker lid is van een orgaan.
+
+Organen check
+=============
+
+Hiervoor moet je je model een klein beetje uitbreiden. De model waar deze rechten op van toepassing zijn, moet de `User\Permissions\Resource\OrganResourceInterface` implementeren. Deze extend van de `ResourceInterface` van de ACL zelf. Je moet dus de `getResourceId()` en `getResourceOrgan()` methoden implementeren.
+
+Als voorbeeld heb je een activiteit model. Hierbij zou `getResourceId()` gewoon `activity` returnen. En `getResourceOrgan()` returned een `Decision\Model\Organ`. Namelijk, het orgaan wat rechten heeft over dat model.
+
+Nu kun je de volgende rule toevoegen:
+
+```php
+use User\Permissions\Assertion\IsOrganMember;
+
+/* ... */
+
+$acl->allow('user', 'activity', 'edit', new IsOrganMember());
+```
+
+En kun je als volgt checken of een user de rechten heeft om deze activiteit te editen:
+
+```php
+// $user komt uit de ServiceManager service 'user_role'
+// $activity implementeert dus User\Permissions\Resource\OrganResourceInterface
+$acl->isAllowed($user, $activity, 'edit');
+```
+
+Dit zal allowed zijn, als `$user` in het orgaan zit dat `$activity->getResourceOrgan()` returned.
