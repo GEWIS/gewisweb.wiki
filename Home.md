@@ -1,1 +1,1 @@
-De wiki pagina voor de development van de nieuwe GEWIS website.
+On this wiki you can find various topics related to the development of the GEWIS website. For new developers the [development setup](development-setup) guide is a good place to start.
