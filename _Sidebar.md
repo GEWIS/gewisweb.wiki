@@ -5,7 +5,7 @@
     - [Production](development-setup)
 * View helpers
     - [Translation](translation-view-helper)
-    - [URL](url-view-helper)
+    - [URL](javascript-url-view-helper)
     - [File](file-storage)
     - [Markdown](markdown-view-helper)
     - [ACL](ACL)
