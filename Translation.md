@@ -1,6 +1,3 @@
-Translation
-===========
-
 The website is translated using `gettext`. By default, all strings are written
 in English.
 
