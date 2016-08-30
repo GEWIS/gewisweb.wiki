@@ -1,5 +1,5 @@
 Production installation
-============
+------------
 - Clone the repository.
 - Install dependencies using composer: `php composer.phar install`
 - Create a new MySQL database.
@@ -19,7 +19,7 @@ Production installation
 - run `./web orm:generate-proxies`
 
 Upgrading
-============
+------------
 After upgrading to a new version complete the following steps (not all steps may be required)
 - Run `php composer.phar install -o` to generate a composer classmap
 - Run `genclassmap.sh` to generate module class maps
