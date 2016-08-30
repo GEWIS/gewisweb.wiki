@@ -2,7 +2,7 @@
     - [Development](development-setup)
     - [Testing](testdata)
     - [Configuration](configuration)
-    - [Production](development-setup)
+    - [Production](production-setup)
 * View helpers
     - [Translation](translation-view-helper)
     - [URL](javascript-url-view-helper)
