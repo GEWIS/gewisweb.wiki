@@ -4,10 +4,11 @@
     - [Configuration](configuration)
     - [Production](development-setup)
 * View helpers
-    - [Translation](translation-helper)
-    - [URL](url-helper)
-    - [File](file-helper)
-    - [Markdown](markdown-helper)
+    - [Translation](translation-view-helper)
+    - [URL](url-view-helper)
+    - [File](file-storage)
+    - [Markdown](markdown-view-helper)
+    - [ACL](ACL)
 * Components
     - [ACL](ACL)
     - [OASE](OASE)
