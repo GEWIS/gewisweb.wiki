@@ -1,0 +1,1 @@
+In a view you can use `$this->translate()` to translate a string. Look at [translation](translation) for more details.
