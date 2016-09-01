@@ -6,7 +6,7 @@ Method #1 Docker
 - Install docker and docker-compose
 - Run `docker-compose up -d`
 - Run `./dockerexec composer install`
-- Run `./dockerexec./web orm:schema-tool:create`
+- Run `./dockerexec ./web orm:schema-tool:create`
 
 If you need testdata run the following commands
 ```sh
