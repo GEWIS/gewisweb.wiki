@@ -3,6 +3,7 @@
     - [Testing](testdata)
     - [Configuration](configuration)
     - [Production](production-setup)
+    - [Troubleshooter](troubleshooter)
 * View helpers
     - [Translation](translation-view-helper)
     - [URL](javascript-url-view-helper)
