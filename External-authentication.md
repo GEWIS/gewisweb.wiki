@@ -36,6 +36,21 @@ Basic flow
 See also the sequence diagram below:
 
 ![App authentication](https://raw.githubusercontent.com/wiki/GEWIS/gewisweb/img/gewisweb-app-auth.png)
+<!---
+title GEWIS website app authentication
+
+User->App: Authentication Request
+App->User: Redirect to gewisweb for token
+User->gewisweb: Request token
+
+opt User is not authenticated on gewisweb
+    gewisweb->User: Login form
+    User->gewisweb: Credentials
+end
+
+gewisweb->User: Callback URL with token
+User->App: Visit callback URL
+-->
 
 Verifying a token
 -----------------
