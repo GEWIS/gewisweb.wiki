@@ -1,8 +1,6 @@
 Authentication API
 ==================
-Uses the following technologies:
-
-- JWT
+The authentication API for the GEWIS website uses [JWT](https://jwt.io/) tokens and it's usage is described below.
 
 Token
 -----
