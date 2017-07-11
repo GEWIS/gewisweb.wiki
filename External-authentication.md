@@ -37,6 +37,8 @@ Basic flow
 
 See also the sequence diagram below:
 
+![App authentication](https://raw.githubusercontent.com/wiki/GEWIS/gewisweb/img/gewisweb-app-auth.png)
+
 Verifying a token
 -----------------
 To verify the token, the following needs to be verified:
