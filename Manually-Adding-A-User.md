@@ -1,9 +1,9 @@
 **Step 1. Add to `Member` table**
 
-First, we need to add the person to the `Member` table. In this example, we'll assume that the person is called Frank.
+First, we need to add the person to the `Member` table. In this example, we'll assume that the person is called Frans.
 
 ```sql
-INSERT INTO Member (lidnr, generation, firstName, type, changedOn, expiration, paid) VALUES (1337, 2017, "Frank", "ordinary", "1970-01-01", "1970-01-01", 1);
+INSERT INTO Member (lidnr, generation, firstName, type, changedOn, expiration, paid) VALUES (1337, 2017, "Frans", "ordinary", "1970-01-01", "1970-01-01", 1);
 ```
 
 **Step 2. Add to `User` table**
