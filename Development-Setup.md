@@ -7,6 +7,14 @@ Method #1 Docker
 - Run `docker-compose up -d`
 - Run `./dockerexec composer install`
 - Copy `./config/autoload/doctrine.local.development.php.dist` to `./config/autoload/doctrine.local.php`
+- Make sure the ./config/autoload/doctrine.local.php contains the following values:
+```
+                    'host'     => 'webmysql',
+                    'port'     => '3306',
+                    'user'     => 'gewis',
+                    'password' => 'gewis',
+                    'dbname'   => 'gewis',
+```
 - Run `./dockerexec ./web orm:schema-tool:create`
 
 If you need testdata run the following commands
