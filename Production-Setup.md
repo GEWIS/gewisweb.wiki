@@ -23,7 +23,7 @@ Upgrading
 After upgrading to a new version complete the following steps (not all steps may be required)
 - Run `php composer.phar install -o` to generate a composer classmap
 - Run `genclassmap.sh` to generate module class maps
-- Run `./web orm:schema-tool:update`
-- Run `./web orm:generate-proxies` (if needed)
+- Run `./web orm:schema-tool:update` (if needed)
+- Run `./web orm:generate-proxies` 
 - Update the css files (if needed)
 - Clear PHP's APC cache. (if enabled)
