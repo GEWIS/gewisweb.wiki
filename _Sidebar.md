@@ -17,4 +17,4 @@
     - [API](API)
     - [Translation](Translation)
 * Sub-projects
-    -[Activity Redesign](Activity Redesign)
+    -[Activity Redesign](Activity-Redesign)
