@@ -17,6 +17,7 @@ The split made at the conceptual level should influence the construction of our 
 
 Apart from splitting this into event and subscription list, it might be a good idea to distribute the data-fields that will most likely be given to subscription-list conceptually grouped over multiple models, to reduce the size of the individual models. This should be done carefully, as their is a direct link between the models and the Doctrine DBAL, but I think we can do more to make the models simpler than currently has been done. 
 >Proposal A2: The models _event_ and _subscription-list_ will be created. Ideally, the event model will be reused/integrated with the similar NewsItem model (`module/Frontpage/src/Frontpage/Model/NewsItem.php`)
+
 >Proposal A3: The models for _event_ and _subscription-list_ will be split into multiple models of related concepts until the final models have a manageable size.
 
 Another issue that can be solved at the model level is translation. Currently, to increase abstraction and decrease code duplication at the View/Controller layer, the service layer constructs 'translated' activity models, that have their fields populated with the requested language, if available (if not, the entry of the default language can be provided) ('default' is perhaps a bad name, as this is not a fixed language, in fact. I will use this term regardless, as 'other' language sounds awful). The implementation of this was rather hackish and has eventually contributed to the complexity involved in adding fields to the activity
