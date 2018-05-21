@@ -6,8 +6,8 @@ The main goal of the redesign of the activity module is to improve maintainabili
 
 Model
 ---
-The following diagram is a class diagram of the new models for the activity module.
-**TODO: ADD DIAGRAM. Uploading an image can't be done via the web interface**
+Below is a class diagram of the new models for the activity module.
+![alt](https://i.imgur.com/e6jVTv6.png)
 
 The main changes are:
  * `Activity` has been split into an `Activity`, containing the data of the actual activity and a `SubscriptionList`, containing the data of a possible subscription list. 
