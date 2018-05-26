@@ -18,7 +18,7 @@ The main changes are:
  4. Return the actual `LocalisedText` object. (useful for admin approval)
  * The boolean flags associated with the `Activity` model can be replaced by a list of 'categories'. These categories function similar to tags, i.e. an `Activity` can have multiple categories and there is no specific relation between the categories. 
 
-* Could have: multiple subscription lists and subscription lists without activities (these will be unlisted)
+* Could have: multiple subscription lists and subscription lists without activities (these will be unlisted). A use-case for multiple subscription lists is when there are two lists for different types of subscriptions, where one of the lists has priority over the others. This can be implemented in the UI as multiple 'tabs' on an activity.
 
 CRUD
 ----
@@ -32,4 +32,4 @@ Roadmap
 
 3. Split `Activity` into `Activity` and `SignupList` and add the activity categories.
 
-4. Optional: Create separate signuplists.
+4. Create the option for multiple signuplists.
