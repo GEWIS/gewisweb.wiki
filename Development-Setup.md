@@ -4,7 +4,7 @@ There are various setups which you can use for local development of gewisweb. Wh
 Method #1 Docker
 ------------
 - Install docker and docker-compose
-- Run `docker-compose up -d`
+- Run `docker-compose up -d` (possibly with sudo)
 - Run `./dockerexec composer install`
 - Copy `./config/autoload/doctrine.local.development.php.dist` to `./config/autoload/doctrine.local.php`
 - Make sure the ./config/autoload/doctrine.local.php contains the following values:
