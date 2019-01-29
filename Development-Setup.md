@@ -1,5 +1,7 @@
 There are various setups which you can use for local development of gewisweb. Which method you choose will depend on your personal preference and current setup. For instance if you already have a local webserver you may prefer to use a local setup rather than vagrant or docker. It is recommended to read this page carefully and the choose the method which suits you best.
 
+It's probably most easy to use a Linux virtual machine in combination with the Docker method below.
+
 
 Method #1 Docker
 ------------
