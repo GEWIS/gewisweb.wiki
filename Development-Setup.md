@@ -9,6 +9,7 @@ Method #1 Docker
 - Run `docker-compose up -d` (possibly with sudo)
 - Run `./dockerexec composer install`
 - Copy `./config/autoload/doctrine.local.development.php.dist` to `./config/autoload/doctrine.local.php`
+- Copy `./config/autoload/local.php.dist` to `./config/autoload/local.php`
 - Make sure the ./config/autoload/doctrine.local.php contains the following values:
 ```
                     'host'     => 'webmysql',
@@ -44,6 +45,7 @@ Method #3 Local
 - Copy `config/autoload/doctrine.local.php.dist` to
   `config/autoload/doctrine.local.php` and configure the database settings in
   it.
+- Copy `./config/autoload/local.php.dist` to `./config/autoload/local.php`
 - Give the webserver's user read and write permissions to the `data/` and
   `public/data/` directories.
 - Run `./web orm:schema-tool:create` to populate the
