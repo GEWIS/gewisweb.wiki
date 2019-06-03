@@ -18,3 +18,4 @@
     - [Translation](Translation)
 * Sub-projects
     - [Activity Redesign](Activity-Redesign)
+    - [Option calendar v2](Activity-option-calendar-v2)
