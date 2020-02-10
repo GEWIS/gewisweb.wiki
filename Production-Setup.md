@@ -26,4 +26,4 @@ After upgrading to a new version complete the following steps (not all steps may
 - Run `./web orm:schema-tool:update` (if needed)
 - Run `./web orm:generate-proxies` 
 - Update the css files (if needed)
-- Clear PHP's APC cache. (if enabled) (you can use `apc_clear_cache('web');` in php interactive mode, ran by `php -a`)
+- Clear PHP's APC cache. (if enabled) (you can use `apc_clear_cache();` and `apc_clear_cache('web');` in php interactive mode, ran by `php -a`)
