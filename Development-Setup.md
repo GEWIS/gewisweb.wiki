@@ -58,13 +58,9 @@ Configuration for scss editing
 ------------
 
 If you need to edit stylesheets, you need to be able to compile scss files
-locally. For that, follow the next steps:
+locally. For that, you will need nodejs and npm installed. To generate the css files:
 
-- Install nodejs and npm (npm should be bundled with node).
-- Install Ruby and the Sass gem `gem install sass`
-- Install grunt-cli globally, `npm install -g grunt-cli`
-- Install local dependencies (in the directory of the GEWIS Website), `npm install`
+- Execute `npm install`
+- Execute `npm run scss`
 
-To compile scss files, simply run `grunt css`. While working on the
-stylesheets, it may be nice to let grunt watch the stylesheet and
-automatically recomple. For this, you can run `grunt watch`.
+That will create a production build however. For development, you can run `npm run watch` which automatically regenerates the css files when you modify them.
