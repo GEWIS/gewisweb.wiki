@@ -1,4 +1,5 @@
 * Setup
+    - [Docker deployment](docker-deployment)
     - [Development](development-setup)
     - [Testing](testdata)
     - [Configuration](configuration)
