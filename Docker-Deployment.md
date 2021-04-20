@@ -2,9 +2,20 @@
 The repository contains a Makefile with many useful operations. Some are highlighted below, but for a full overview, see [the Makefile itself](https://github.com/GEWIS/gewisweb/blob/master/Makefile).
 
 # Development
-Clone the repository and copy `.env.dist` to `.env`. You can adjust the environment variables that are passed to the Docker container here.
+Clone the repository and copy `.env.dist` to `.env`, the contents of the environment file are passed to the Docker container. You should change `APP_ENV` to `development`, you can adjust the other environment variables as you wish.
 
 To run the development version you can use `docker-compose up -d`. If you made changes you can also use `make rundev`. This will rebuild the docker images with the changes you made and deploy these.
+
+After this you should run `./dockerexec ./web orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
+```
+./dockerexec ./web testdata user
+./dockerexec ./web testdata activity
+./dockerexec ./web testdata decision
+./dockerexec ./web testdata education
+./dockerexec ./web testdata page
+./dockerexec ./web testdata photo
+./dockerexec ./web testdata poll
+```
 
 You can also run a version of the production images locally using `make runprod`.
 
