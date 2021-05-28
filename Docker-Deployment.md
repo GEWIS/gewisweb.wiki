@@ -4,7 +4,7 @@ The repository contains a Makefile with many useful operations. Some are highlig
 # Development
 Clone the repository and copy `.env.dist` to `.env`, the contents of the environment file are passed to the Docker container. You should change `APP_ENV` to `development`, you can adjust the other environment variables as you wish.
 
-To run the development version you can use `docker-compose up -d`. If you made changes you can also use `make rundev`. This will rebuild the docker images with the changes you made and deploy these.
+To run the development version you can use `docker-compose up -d`. If you made changes you can also use `make rundev` (you can run `docker-compose up -d --build` instead if you only made code changes). This will rebuild the docker images with the changes you made and deploy these.
 
 After this you should run `./dockerexec ./web orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
 ```
