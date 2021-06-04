@@ -19,6 +19,8 @@ After this you should run `./dockerexec ./web orm:schema-tool:create` to build t
 
 You can also run a version of the production images locally using `make runprod`.
 
+Many IDEs are more convenient to work with when dependencies are found because it improves the understanding the IDE has about the code. To copy the composer dependencies from the container run `make getvendordir`.
+
 # Managing dependencies
 To update dependencies (composer.lock, package-lock.json) and to renew the stylesheet, you can run `make update`. There also exist seperate make actions for these.
 
