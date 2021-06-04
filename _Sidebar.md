@@ -1,9 +1,9 @@
 * Setup
     - [Docker deployment](docker-deployment)
     - [Development](development-setup)
-    - [Testing](testdata)
-    - [Configuration](configuration)
     - [Production](production-setup)
+    - [Configuration](configuration)
+    - [Testing](testdata)
     - [Troubleshooter](troubleshooter)
 * View helpers
     - [Translation](translation-view-helper)
