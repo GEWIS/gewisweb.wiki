@@ -31,4 +31,4 @@ Portainer sadly does not accept the `.env` file, so you need to use the commente
 To renew the image used by Portainer, stop (**do not delete or you will delete the volumes as well**) the stack. Then go to images and delete the image that you want to renew. When you start the stack again, Portainer will pull the fresh image.
 
 # Speeding up builds
-While the Dockerfile is optimized to encourage fast parralelizable builds, it can be made slightly faster by enabling [Docker BuildKit](https://docs.docker.com/develop/develop-images/build_enhancements/).
+While the Dockerfile is optimized to encourage fast parallelizable builds, it can be made slightly faster by enabling [Docker BuildKit](https://docs.docker.com/develop/develop-images/build_enhancements/).
