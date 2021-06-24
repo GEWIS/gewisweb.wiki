@@ -1,7 +1,5 @@
 * Setup
-    - [Docker deployment](docker-deployment)
-    - [Development](development-setup)
-    - [Production](production-setup)
+    - [Docker Deployment](docker-deployment)
     - [Configuration](configuration)
     - [Testing](testdata)
     - [Troubleshooter](troubleshooter)
