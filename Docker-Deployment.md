@@ -33,22 +33,7 @@ Portainer sadly does not accept the `.env` file, so you need to use the commente
 To renew the image used by Portainer, stop (**do not delete or you will delete the volumes as well**) the stack. Then go to images and delete the image that you want to renew. When you start the stack again, Portainer will pull the fresh image.
 
 # Replenishing shared volumes with new files
-When you deploy a new version of the container, the shared volumes are not updated automatically. If any changes are made to the default contents of these, you can run `make replenish`. On Portainer, you can use the following code to pull changes from GitHub: 
-```
-export REPOSITORY="GEWIS"
-export BRANCH="master"
-cd /tmp
-apt-get update && apt-get install -y wget
-wget "https://github.com/${REPOSITORY}/gewisweb/archive/refs/heads/${BRANCH}.zip"
-unzip ${BRANCH}.zip
-rm ${BRANCH}.zip
-cp -R -u gewisweb-${BRANCH}/public/* /code/public/
-chown -R  www-data:www-data /code/public
-cp -R -u gewisweb-${BRANCH}/data/* /code/data/
-chown -R  www-data:www-data /code/data
-rm -R /tmp/gewisweb-${BRANCH}
-cd /code
-```
+When you deploy a new version of the container, the shared volumes are not updated automatically. If any changes are made to the default contents of these, you can run `make replenish`. On Portainer, you can run `sh ./replenish.sh` inside the container to pull changes from `GEWIS/gewisweb/master`.
 
 # Speeding up builds
 While the Dockerfiles are optimized to encourage fast builds in parallel, it can be made slightly faster by enabling [Docker BuildKit](https://docs.docker.com/develop/develop-images/build_enhancements/).
