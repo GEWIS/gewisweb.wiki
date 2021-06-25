@@ -1,6 +1,5 @@
 * Setup
     - [Docker Deployment](docker-deployment)
-    - [Configuration](configuration)
     - [Testing](testdata)
     - [Troubleshooter](troubleshooter)
 * View helpers
