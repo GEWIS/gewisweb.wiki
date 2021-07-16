@@ -6,6 +6,7 @@
     - [Docker Deployment](docker-deployment)
     - [Development aids](development-aids)
     - [Troubleshooter](troubleshooter)
+    - [Manually adding a user](manually-adding-a-user)
 * Architecture
     - [Modules](modules)
     - [Extended MVC](extended-mvc)
@@ -24,4 +25,5 @@
 * Archive
     - [Activity Redesign](activity-redesign-archived)
     - [Testing](testdata-archived)
+    - [Production Setup](production-setup-archived)
     - [Functional Specification (Dutch)](functionele-specificatie-archived)
