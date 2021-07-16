@@ -7,6 +7,7 @@
     - [Troubleshooter](troubleshooter)
 * Architecture
     - [Modules](modules)
+    - [Extended MVC](extended-mvc)
 * Components
     - [ACL](acl)
     - [OASE](oase)
