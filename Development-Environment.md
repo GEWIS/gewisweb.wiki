@@ -14,6 +14,8 @@ Minimum required tools:
 
 As WSL does currently not provide support for GUIs you may want to use Windows applications to edit the files. WSL exposes its files to Windows under `\\wsl$\Ubuntu\` (a network location), which you can easily specify in PhpStorm or your preferred IDE.
 
+It is also possible to use Docker for Windows, however, this comes with a severe performance hit and is not recommended.
+
 # Virtual Machine (on Windows)
 1. Install [VirtualBox](https://www.virtualbox.org/) on your device. You can also use Hyper-V or an other alternative if you know how to use it.
 2. Download an `.iso` image for [Ubuntu](https://ubuntu.com/) or your favorite Linux distribution of choice.
