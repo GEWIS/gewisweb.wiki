@@ -16,9 +16,12 @@ Minimum required tools:
 2. Download an `.iso` image for [Ubuntu](https://ubuntu.com/) or your favorite Linux distribution of choice.
 3. Create a new Virtual Machine using the image you downloaded.
 
+You can now follow the rest of the steps under Linux.
+
 # Linux
 Assuming you use Ubuntu, the steps are as follows:
 1. Run `apt-get install -y docker docker-compose git`
+
 (If you use any other Linux distribution, we trust you know how to use it)
 
 # Further installation steps
