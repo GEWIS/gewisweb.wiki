@@ -12,7 +12,7 @@ And after installation:
 * `git`
 
 # Windows (WSL2)
-1. Install Ubuntu 20.04 LTS on WSL2 as described [here](https://ubuntu.com/wsl).
+1. Install Ubuntu on WSL2 as described [here](https://ubuntu.com/wsl).
 2. Follow the steps under [Linux](#linux).
 
 As WSL does currently not provide support for GUIs you may want to use Windows applications to edit the files. WSL exposes its files to Windows under `\\wsl$\Ubuntu\` (a network location), which you can easily specify in PhpStorm or your preferred IDE.
