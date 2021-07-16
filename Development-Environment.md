@@ -28,4 +28,4 @@ We recommend to use [PhpStorm](https://www.jetbrains.com/phpstorm/) as an IDE an
 
 If you are unfamiliar with [Git](https://git-scm.com/), you can use [GitKraken](https://www.gitkraken.com/) or any other Git client which provides an easy-to-use user interface.
 
-To get an optimal development experience, you can install additonal tools that can aid the process. Read more about that on the [Development aids](development-aids) page.
+To get an optimal development experience, you can install additional tools that can aid the process. Read more about that on the [Development aids](development-aids) page.
