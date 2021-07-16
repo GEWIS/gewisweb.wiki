@@ -20,7 +20,7 @@ You can now follow the rest of the steps under Linux.
 
 # Linux
 Assuming you use Ubuntu, the steps are as follows:
-1. Run `apt-get install -y docker docker-compose git`
+1. Run `apt-get install -y docker docker-compose git make`
 
 (If you use any other Linux distribution, we trust you know how to use it)
 
