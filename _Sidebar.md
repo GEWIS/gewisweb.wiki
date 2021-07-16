@@ -7,7 +7,6 @@
     - [URL](javascript-url-view-helper)
     - [File](file-storage)
     - [Markdown](markdown-view-helper)
-    - [ACL](ACL)
 * Components
     - [ACL](ACL)
     - [OASE](OASE)
