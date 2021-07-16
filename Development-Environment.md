@@ -37,7 +37,7 @@ Assuming you use Ubuntu, the steps are as follows:
 If you use any other Linux distribution, we trust you know how to use it.
 
 # Further Installation Steps
-To actually use the website you have to build the Docker container(s), see the [Docker Deployment page](https://github.com/GEWIS/gewisweb/wiki/docker-deployment) for more details on how to do this. Afterwards, you should be able to access the website through `http://localhost`.
+To actually use the website you have to build the Docker container(s), see the [Docker Deployment page](docker-deployment) for more details on how to do this. Afterwards, you should be able to access the website through `http://localhost`.
 
 For editing project files, a good IDE is very helpful as it can provide hints while typing.
 
