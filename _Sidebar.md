@@ -1,3 +1,4 @@
+[Home](home)
 * Contributing
     - [Maintainers](maintainers)
     - [Documentation](documentation)
