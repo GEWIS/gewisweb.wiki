@@ -4,11 +4,14 @@ To prepare the development environment, you will first need to choose how to dep
 * On native Linux you will get the best performance and support for tooling.
 
 Minimum required tools:
+* `apt`
+
+And after installation:
 * `docker`
 * `docker-compose`
 * `git`
 
-# Windows
+# Windows (WSL2)
 1. Install Ubuntu 20.04 LTS on WSL2 as described [here](https://ubuntu.com/wsl).
 2. Follow the steps under [Linux](#linux).
 
@@ -16,7 +19,7 @@ As WSL does currently not provide support for GUIs you may want to use Windows a
 
 It is also possible to use Docker for Windows, however, this comes with a severe performance hit and is not recommended.
 
-# Virtual Machine (on Windows)
+# Windows (Virtual Machine)
 1. Install [VirtualBox](https://www.virtualbox.org/) on your device. You can also use Hyper-V or an other alternative if you know how to use it.
 2. Download an `.iso` image for [Ubuntu](https://ubuntu.com/) or your favorite Linux distribution of choice.
 3. Create a new Virtual Machine using the image you downloaded.
