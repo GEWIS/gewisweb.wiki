@@ -25,6 +25,8 @@ Many IDEs are more convenient to work with when dependencies are found because i
 To update dependencies (composer.lock, package-lock.json) and to renew the stylesheet, you can run `make update`. There also exist seperate make actions for these.
 
 # Managing images
+Images are available on the [GEWIS package repository](https://pkg.gewis.nl/).
+
 To renew all images, run `make all`. You can also only renew the production or development images using `make prod` and `make dev` respectively. The first time you can one of these commands, Docker may ask for credentials for the GEWIS image server.
 
 # Deploying in Portainer
