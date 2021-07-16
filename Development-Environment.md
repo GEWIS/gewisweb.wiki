@@ -30,7 +30,10 @@ You can now follow the rest of the steps under [Linux](#linux).
 Assuming you use Ubuntu, the steps are as follows:
 1. Install Docker Engine for Ubuntu as described [here](https://docs.docker.com/engine/install/ubuntu/).
 2. Install Docker Compose for Linux as described [here](https://docs.docker.com/compose/install/#linux).
-3. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
+3. Enable Docker BuildKit for better performance while building images as described [here](https://docs.docker.com/develop/develop-images/build_enhancements/#to-enable-buildkit-builds) (the second permanent option is preferred).
+4. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
+
+The Docker daemon is not always active on a fresh startup, you can enable it via `sudo service docker start`.
 
 *: It is recommended you use SSH keys to connect to GitHub, read more about how to use SSH keys with GitHub [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).
 
