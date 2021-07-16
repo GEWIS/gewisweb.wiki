@@ -11,7 +11,6 @@
     - [Extended MVC](extended-mvc)
 * Components
     - [ACL](acl)
-    - [OASE](oase)
     - [File storage](file-storage)
     - [API](api)
     - [Translation](translation)
