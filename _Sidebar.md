@@ -1,5 +1,6 @@
 * Contributing
-    - [Maintainers](Maintainers)
+    - [Maintainers](maintainers)
+    - [Development environment](development-environment)
     - [Docker Deployment](docker-deployment)
     - [Troubleshooter](troubleshooter)
 * View helpers
@@ -14,8 +15,7 @@
     - [API](API)
     - [Translation](Translation)
 * Sub-projects
-    - [Activity Redesign](Activity-Redesign)
-    - [Option calendar v2](Activity-option-calendar-v2)
-    - [Upgrading to Zend Framework 3 Laminas MVC](Upgrading-to-Zend-Framework-3-Laminas-MVC)
+    - [Option calendar v2](activity-option-calendar-v2)
 * Archive
-    - [Testing](Testdata-ARCHIVED)
+    - [Activity Redesign](activity-redesign-archived)
+    - [Testing](testdata-archived)
