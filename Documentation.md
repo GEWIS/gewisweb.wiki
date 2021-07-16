@@ -9,3 +9,4 @@ Most prominently we make use of the following dependencies:
  - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) for creating views (web pages)
  - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/javascript) for adding functionalities to these pages
  - [Bootstrap](https://getbootstrap.com/docs/3.4/) for making our website beautiful
+ - [Docker](https://docs.docker.com/engine/reference/builder/) and [Docker Compose](https://docs.docker.com/compose/compose-file/compose-file-v3/) for deploying everything
