@@ -8,4 +8,4 @@ Most prominently we make use of the following dependencies:
  - [NGINX](http://nginx.org/en/docs/) as a proxy for the php-fpm instance and serving static files
  - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) for creating views (web pages)
  - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/javascript) for adding functionalities to these pages
- - [Bootstrap](https://getbootstrap.com/) for making our website beautiful
+ - [Bootstrap](https://getbootstrap.com/docs/3.4/) for making our website beautiful
