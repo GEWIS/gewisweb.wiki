@@ -16,6 +16,7 @@ After this you should run `./dockerexec ./web orm:schema-tool:create` to build t
 ./dockerexec ./web testdata photo
 ./dockerexec ./web testdata poll
 ```
+(note that all generated users have _password_ as their password)
 
 You can also run a version of the production images locally using `make runprod`.
 
