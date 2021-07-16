@@ -6,7 +6,7 @@ Clone the repository and copy `.env.dist` to `.env`, the contents of the environ
 
 To run the development version you can use `docker-compose up -d`. If you made changes you can also use `make rundev` (you can run `docker-compose up -d --build` instead if you only made code changes). This will rebuild the docker images with the changes you made and deploy these.
 
-After this you should run `./dockerexec ./web orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
+After this you should run `./dockerexec ./orm orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
 ```
 ./dockerexec ./web testdata user
 ./dockerexec ./web testdata activity
