@@ -1,7 +1,7 @@
 To prepare the development environment, you will first need to choose how to deploy your application:
-* If you use windows, you are recommended to make use of WSL2 in combination with Docker for Windows.
+* If you use windows, you are recommended to make use of WSL2 and run Docker 'natively' on Linux.
 * If you cannot use WSL2 on Windows, you are recommended to make use of a Virtual Machine running Linux.
-* On Linux you will get the best performance and support for tooling.
+* On native Linux you will get the best performance and support for tooling.
 
 Minimum required tools:
 * `docker`
@@ -9,22 +9,31 @@ Minimum required tools:
 * `git`
 
 # Windows
-1. 
+1. Install Ubuntu 20.04 LTS on WSL2 as described [here](https://ubuntu.com/wsl).
+2. Follow the steps under [Linux](#linux).
 
-# Virtual Machine
+As WSL does currently not provide support for GUIs you may want to use Windows applications to edit the files. WSL exposes its files to Windows under `\\wsl$\Ubuntu\` (a network location), which you can easily specify in PhpStorm or your preferred IDE.
+
+# Virtual Machine (on Windows)
 1. Install [VirtualBox](https://www.virtualbox.org/) on your device. You can also use Hyper-V or an other alternative if you know how to use it.
 2. Download an `.iso` image for [Ubuntu](https://ubuntu.com/) or your favorite Linux distribution of choice.
 3. Create a new Virtual Machine using the image you downloaded.
 
-You can now follow the rest of the steps under Linux.
+You can now follow the rest of the steps under [Linux](#linux).
 
 # Linux
 Assuming you use Ubuntu, the steps are as follows:
-1. Run `apt-get install -y docker docker-compose git make`
+1. Install Docker Engine for Ubuntu as described [here](https://docs.docker.com/engine/install/ubuntu/).
+2. Install Docker Compose for Linux as described [here](https://docs.docker.com/compose/install/#linux).
+3. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
 
-(If you use any other Linux distribution, we trust you know how to use it)
+*: It is recommended you use SSH keys to connect to GitHub, read more about how to use SSH keys with GitHub [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).
 
-# Further installation steps
+If you use any other Linux distribution, we trust you know how to use it.
+
+# Further Installation Steps
+To actually use the website you have to build the Docker container(s), see the [Docker Deployment page](https://github.com/GEWIS/gewisweb/wiki/docker-deployment) for more details on how to do this. Afterwards, you should be able to access the website through `http://localhost`.
+
 For editing project files, a good IDE is very helpful as it can provide hints while typing.
 
 We recommend to use [PhpStorm](https://www.jetbrains.com/phpstorm/) as an IDE and note that you are able to get a free professional license using your @student.tue.nl email address. You will need to renew this license yearly.
