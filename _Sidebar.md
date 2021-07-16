@@ -1,7 +1,7 @@
 * Contributing
     - [Maintainers](maintainers)
     - [Documentation](documentation)
-    - [Development environment](development-environment)
+    - [Development Environment](development-environment)
     - [Docker Deployment](docker-deployment)
     - [Development aids](development-aids)
     - [Troubleshooter](troubleshooter)
