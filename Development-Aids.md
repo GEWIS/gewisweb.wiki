@@ -5,4 +5,4 @@ You can now use the following commands from the `Makefile` as well:
 * `make phpcsfix` to beatify _all_ project code.
 * `make phpstan` to perform a static code analysis to find probable bugs.
 
-On Linux or inside WSL, you can run `apt-get install -y php-cli php-composer php-intl php-soap php-imagick php-memcached php-xdebug` followed by `composer install -o --ignore-platform-reqs` to circumvent Docker (which can be slow) and run the above mentioned commands natively (see the `Makefile` for the actual commands used).
+On Linux or inside WSL, you can run `apt-get install -y composer php-cli php-intl php-soap php-imagick php-memcached php-xdebug` followed by `composer install -o --ignore-platform-reqs` to circumvent Docker (which can be slow) and run the above mentioned commands natively (see the `Makefile` for the actual commands used).
