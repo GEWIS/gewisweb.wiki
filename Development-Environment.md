@@ -1,7 +1,7 @@
 To prepare the development environment, you will first need to choose how to deploy your application:
-* If you use windows, you are recommended to make use of WSL2 and run Docker 'natively' on Linux.
-* If you cannot use WSL2 on Windows, you are recommended to make use of a Virtual Machine running Linux.
-* On native Linux you will get the best performance and support for tooling.
+* If you use windows, you are recommended to make use of WSL2 and run Docker 'natively' on Linux (faster).
+* If you cannot use WSL2 on Windows, you are recommended to make use of a Virtual Machine running Linux (fast).
+* On native Linux you will get the best performance and support for tooling (fastest).
 
 Minimum required tools:
 * `apt`
