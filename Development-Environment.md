@@ -23,11 +23,13 @@ It is also possible to use Docker for Windows, however, this comes with a severe
 1. Install [VirtualBox](https://www.virtualbox.org/) on your device. You can also use Hyper-V or an other alternative if you know how to use it.
 2. Download an `.iso` image for [Ubuntu](https://ubuntu.com/) or your favorite Linux distribution of choice.
 3. Create a new Virtual Machine using the image you downloaded.
+4. It is recommended (but optional) to enable [VirtualBox Guest Additions](https://help.ubuntu.com/community/VirtualBox/GuestAdditions)
 
 You can now follow the rest of the steps under [Linux](#linux).
 
 # Linux
 Assuming you use Ubuntu, the steps are as follows:
+0. Update all packages by running `sudo apt update && sudo apt upgrade`
 1. Install Docker Engine for Ubuntu as described [here](https://docs.docker.com/engine/install/ubuntu/).
 2. Install Docker Compose for Linux as described [here](https://docs.docker.com/compose/install/#linux).
 3. Enable Docker BuildKit for better performance while building images as described [here](https://docs.docker.com/develop/develop-images/build_enhancements/#to-enable-buildkit-builds) (the second permanent option is preferred).
