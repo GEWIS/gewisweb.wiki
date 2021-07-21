@@ -3,6 +3,10 @@ To prepare the development environment, you will first need to choose how to dep
 * If you cannot use WSL2 on Windows, you are recommended to make use of a Virtual Machine running Linux (fast).
 * On native Linux you will get the best performance and support for tooling (fastest).
 
+Minimum system requirements:
+* approximately 20GB of RAM
+* minimum of 4GB of RAM, 8GB recommended
+
 Minimum required tools:
 * `apt`
 
