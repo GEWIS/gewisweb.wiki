@@ -19,6 +19,8 @@ After this you should run `./dockerexec ./orm orm:schema-tool:create` to build t
 ```
 (note that all generated users have `password` as their password)
 
+You can now access the test version of the website at `http://localhost:80`. You can also access PhpMyAdmin at `http://localhost:8080` where you can modify the database schema and alter data.
+
 You can also run a version of the production images locally using `make runprod`.
 
 Many IDEs are more convenient to work with when dependencies are found because it improves the understanding the IDE has about the code. To copy the composer dependencies from the container run `make getvendordir`.
