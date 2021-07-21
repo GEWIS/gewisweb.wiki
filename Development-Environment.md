@@ -14,6 +14,7 @@ And after installation:
 * `docker`
 * `docker-compose`
 * `git`
+* `make`
 
 # Windows (WSL2)
 1. Install Ubuntu on WSL2 as described [here](https://ubuntu.com/wsl).
@@ -38,7 +39,8 @@ Assuming you use Ubuntu, the steps are as follows:
 3. Install Docker Compose for Linux as described [here](https://docs.docker.com/compose/install/#linux).
 4. It is recommended (but optional) to enable Docker BuildKit for better performance while building images as described [here](https://docs.docker.com/develop/develop-images/build_enhancements/#to-enable-buildkit-builds) (the second permanent option is preferred).
 5. It is recommended (but optional) to add yourself to the Docker user group by running `sudo usermod -aG docker <username>`. This way you don't have to insert `sudo` in front of all commands using Docker.
-5. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
+6. Run `apt install make git`
+7. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
 
 The Docker daemon is not always active on a fresh startup, you can enable it via `sudo service docker start`.
 
