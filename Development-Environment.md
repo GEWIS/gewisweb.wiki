@@ -4,7 +4,7 @@ To prepare the development environment, you will first need to choose how to dep
 * On native Linux you will get the best performance and support for tooling (fastest, easiest).
 
 Minimum system requirements:
-* approximately 20GB of RAM
+* approximately 20GB of disk space
 * minimum of 4GB of RAM, 8GB recommended
 
 Minimum required tools:
