@@ -7,7 +7,7 @@ You can now use the following commands from the `Makefile` as well:
 
 On Linux or inside WSL, you can run 
 
-`sudo apt-get install -y php7.4-cli php7.4-curl php7.4-dom php7.4-gd php7.4-intl php7.4-imagick php7.4-mbstring php7.4-memcached php7.4-mysql php7.4-simplexml php7.4-pgsql php7.4-soap php7.4-zip php7.4-xdebug`
+`sudo apt-get install -y php-cli php-curl php-dom php-gd php-intl php-imagick php-mbstring php-memcached php-mysql php-simplexml php-pgsql php-soap php-zip php-xdebug`
 
 followed by `php composer.phar install -o --ignore-platform-reqs`
 
