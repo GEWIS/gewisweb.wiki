@@ -71,8 +71,6 @@ Example:
 
 Photos
 ------
-*This is awaiting a merge of [PR #442](https://github.com/GEWIS/gewisweb/pull/442)*
-
 ### `/api/photo/album/:album_id`
 Returns information about the album with the given ID. Also includes photo's.
 
