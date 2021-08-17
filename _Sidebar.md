@@ -4,7 +4,7 @@
     - [Documentation](documentation)
     - [Development Environment](development-environment)
     - [Docker Deployment](docker-deployment)
-    - [Development aids](development-aids)
+    - [Development Aids](development-aids)
     - [Troubleshooter](troubleshooter)
     - [Manually adding a user](manually-adding-a-user)
 * Architecture
