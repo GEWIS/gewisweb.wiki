@@ -45,7 +45,7 @@ class ClassName
     public function aVeryLongMethodName(
         ClassTypeHint $arg1,
         &$arg2,
-        array $arg3 = [], // Supported in PHP 8.1.
+        array $arg3 = []
     ): void {
         $arg1->anotherLongMethodName(
             $arg3,
