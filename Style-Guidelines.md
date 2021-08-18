@@ -1,0 +1,78 @@
+To make sure the code stays clean and not everyone does things their own way, we have decided to setup style guidelines regarding conventions and standards when contributing to our codebase.
+
+## PHP Standards Recommendations (PSR)
+[PSR](https://www.php-fig.org/)s are the de facto standard when it comes to programming in PHP. We follow [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12](https://www.php-fig.org/psr/psr-12/) with some additional MUSTs.
+
+### Compound Namespaces
+Compound namespaces MUST have a trailing comma:
+```php
+<?php
+
+use Doctrine\ORM\Mapping\{
+    Column,
+    Entity,
+    GeneratedValue,
+    Id,
+    JoinColumn,
+    ManyToOne,
+};
+```
+
+And the following would not be allowed:
+
+```php
+<?php
+
+use Doctrine\ORM\Mapping\{
+    Column,
+    Entity,
+    GeneratedValue,
+    Id,
+    JoinColumn,
+    ManyToOne};
+```
+
+### Argument/parameter lists
+When argument/parameter lists are split across multiple lines they MUST have a trailing comma. This applies to function/method calls and declarations:
+
+```php
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    public function aVeryLongMethodName(
+        ClassTypeHint $arg1,
+        &$arg2,
+        array $arg3 = [], // Supported in PHP 8.1.
+    ): void {
+        $arg1->anotherLongMethodName(
+            $arg3,
+            'value',
+        );
+    }
+}
+```
+
+And the following would not be allowed:
+
+```php
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    public function aVeryLongMethodName(
+        ClassTypeHint $arg1,
+        &$arg2,
+        array $arg3 = []
+    ): void {
+        $arg1->anotherLongMethodName(
+            $arg3,
+            'value'
+        );
+    }
+}
+```
