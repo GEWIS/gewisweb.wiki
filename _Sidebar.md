@@ -14,6 +14,7 @@
     - [ACL](acl)
     - [File storage](file-storage)
     - [API](api)
+    - [External authentication](External-authentication)
     - [Translation](translation)
 * View helpers
     - [Translation](translation-view-helper)
