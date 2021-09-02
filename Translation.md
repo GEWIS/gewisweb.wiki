@@ -30,8 +30,8 @@ In the main directory of the project, there is a `translate-helper` shell
 script. If the script is executed, all strings which are translated by the
 translator, will be gathered in `module/Application/language/gewisweb.pot`.
 From here, the language files (which are located in
-`module/Application/language/`) should be updated by running `msgmerge lang.po
-gewisweb.pot`. This updates the existing language file with newly added
+`module/Application/language/`) are automatically updated by running `msgmerge lang.po
+gewisweb.pot`. (done by shell script as well). This updates the existing language file with newly added
 strings.
 
 Translation
