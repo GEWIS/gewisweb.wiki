@@ -76,3 +76,28 @@ class ClassName
     }
 }
 ```
+
+### Control Structures
+Conditions in control structures MUST be written in Yoda style:
+
+```php
+if (null === $value) {
+```
+
+And the following would not be allowed:
+
+```php
+if ($value === null) {
+```
+
+### Operators
+Identical comparison MUST be used, unless type juggling is necessary:
+```php
+if (null === $value) {
+```
+
+And the following would not be allowed:
+
+```php
+if (null == $value) {
+```
