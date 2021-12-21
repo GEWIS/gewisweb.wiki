@@ -4,6 +4,7 @@
     - [Documentation](documentation)
     - [Development Environment](development-environment)
     - [Docker Deployment](docker-deployment)
+    - [Style Guidelines](style-guidelines)
     - [Development Aids](development-aids)
     - [Troubleshooter](troubleshooter)
     - [Manually adding a user](manually-adding-a-user)
