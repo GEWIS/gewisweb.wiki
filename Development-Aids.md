@@ -12,3 +12,8 @@ On Linux or inside WSL, you can run
 followed by `php composer.phar install -o --ignore-platform-reqs`
 
 to circumvent Docker (which can be slow) and run the above mentioned commands natively (see the `Makefile` for the actual commands used).
+
+### Git hooks
+If you want, you can run `make phpcbf` automatically when you commit by adding a git hook. You can easily do so by running
+
+`echo "make phpcbf" > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit`
