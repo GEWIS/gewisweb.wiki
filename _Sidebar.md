@@ -2,10 +2,11 @@
 * Contributing
     - [Maintainers](maintainers)
     - [Documentation](documentation)
-    - [Development Environment](development-environment)
-    - [Docker Deployment](docker-deployment)
     - [Style Guidelines](style-guidelines)
+    - [Development Environment](development-environment)
+    - [Testing](testing)
     - [Development Aids](development-aids)
+    - [Docker Deployment](docker-deployment)
     - [Troubleshooter](troubleshooter)
     - [Manually adding a user](manually-adding-a-user)
 * Architecture
