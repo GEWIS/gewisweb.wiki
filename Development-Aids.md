@@ -3,6 +3,7 @@ To aid the development process, several development aids are included in the [Ma
 You can now use the following commands from the `Makefile` as well:
 * `make phpcbf` before committing to beautify your changes according to the PSR1 and PSR12 standards.
 * `make phpcsfix` to beatify _all_ project code.
+* `make phpcsfixrisky` to beatify _all_ project code and apply functional changes like typing. **This may change functionality and/or introduce bugs. Use this with caution.**
 * `make phpstan` to perform a static code analysis to find probable bugs.
 
 On Linux or inside WSL, you can run 
