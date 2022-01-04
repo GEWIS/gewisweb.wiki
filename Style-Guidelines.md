@@ -18,7 +18,7 @@ use Doctrine\ORM\Mapping\{
 };
 ```
 
-And the following would not be allowed:
+And the following would **not** be allowed:
 
 ```php
 <?php
@@ -55,7 +55,7 @@ class ClassName
 }
 ```
 
-And the following would not be allowed:
+And the following would **not** be allowed:
 
 ```php
 <?php
@@ -75,6 +75,31 @@ class ClassName
         );
     }
 }
+```
+
+### Named Arguments
+When using named arguments for a function call, arrays MUST **not** be expanded. This preserves readability:
+
+```php
+$this->acl->allow(
+    roles: 'guest',
+    resources: 'company',
+    privileges: ['viewBanner', 'viewFeatured'],
+);
+```
+
+```php
+#[OneToOne(
+    targetEntity: CompanyLocalisedText::class,
+    cascade: ["persist", "remove"],
+    orphanRemoval: true,
+)]
+#[JoinColumn(
+    name: "description_id",
+    referencedColumnName: "id",
+    nullable: false,
+)]
+protected CompanyLocalisedText $description;
 ```
 
 ### Control Structures
