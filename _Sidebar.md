@@ -7,6 +7,7 @@
     - [Development Aids](development-aids)
     - [Testing](testing)
     - [Docker Deployment](docker-deployment)
+    - [Debugging with Xdebug](debugging-with-xdebug)
     - [Troubleshooter](troubleshooter)
     - [Manually adding a user](manually-adding-a-user)
 * Architecture
