@@ -31,6 +31,6 @@ apt-get update
 You can now run `php composer.phar install -o --ignore-platform-reqs`
 
 # Git hooks
-If you want, you can run `make phpcbf` automatically when you commit by adding a git hook. You can easily do so by running
+If you want, you can run `make phpcbf || true` automatically when you commit by adding a git hook. You can easily do so by running
 
 `echo "make phpcbf" > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit`
