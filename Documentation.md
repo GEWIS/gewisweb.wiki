@@ -1,3 +1,7 @@
+# Gewisweb
+All documentation is automatically collected from comments in the code and deployed on [this page](https://gewis.github.io/gewisweb/).
+
+# Dependencies
 The gewisweb project has several dependencies which can be found in [composer.json](https://github.com/GEWIS/gewisweb/blob/master/composer.json) and [package.json](https://github.com/GEWIS/gewisweb/blob/master/package.json).
 
 Most prominently we make use of the following dependencies:
