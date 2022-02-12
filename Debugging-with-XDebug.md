@@ -9,4 +9,4 @@ It is recommended to copy some of the contents from the [development php.ini](ht
 
 # Troubleshooting
 ## Firewall
-Your firewall may block debug connections coming from the Docker container. If you use UFW, you can allow all connections from Docker containers using `sudo ufw allow from 172.16.0.0/12`.
+Your firewall may block debug connections coming from the Docker container. If you use UFW, you can allow all connections from Docker containers using `sudo ufw allow from 172.0.0.0/8`.
