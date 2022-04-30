@@ -51,7 +51,10 @@ Basic flow
 
 See also the sequence diagram below:
 
-![App authentication](https://raw.githubusercontent.com/wiki/GEWIS/gewisweb/img/gewisweb-app-auth.png)
+![GEWIS website app authentication](https://user-images.githubusercontent.com/4983571/166095547-90a7b2ed-6dcb-4315-987a-ee939f6b4de1.svg)
+
+
+<!--- ![App authentication](https://raw.githubusercontent.com/wiki/GEWIS/gewisweb/img/gewisweb-app-auth.png) --->
 <!---
 title GEWIS website app authentication
 
