@@ -12,11 +12,11 @@ You can now use the following commands from the `Makefile` as well:
 # Installing PHP
 On Linux or inside WSL, you can run the following to install PHP and all neccesary extensions:
 
-`sudo apt install -y php8.1-{cli,curl,gd,intl,imagick,mbstring,memcached,mysql,xml,pgsql,zip,xdebug}`
+`sudo apt install -y php8.1-{cli,curl,gd,intl,imagick,mbstring,opcache,memcached,mysql,xml,pgsql,zip,xdebug}`
 
 OR
 
-`sudo apt install -y php-{cli,curl,gd,intl,imagick,mbstring,memcached,mysql,xml,pgsql,zip,xdebug}`
+`sudo apt install -y php-{cli,curl,gd,intl,imagick,mbstring,opcache,memcached,mysql,xml,pgsql,zip,xdebug}`
 
 ## Installing non-default PHP versions
 Ubuntu may not ship with the currently used PHP version. To install another version you can add add a repository that contains them as follows:
