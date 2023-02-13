@@ -8,17 +8,6 @@ To run the development version you can use `docker-compose up -d`. If you made c
 
 After this you should run `./dockerexec ./orm orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
 
-```
-./dockerexec ./web testdata user
-./dockerexec ./web testdata activity
-./dockerexec ./web testdata decision
-./dockerexec ./web testdata education
-./dockerexec ./web testdata page
-./dockerexec ./web testdata photo
-./dockerexec ./web testdata poll
-```
-(note that all generated users have `password` as their password)
-
 You can now access the test version of the website at `http://localhost:80`. You can also access PhpMyAdmin at `http://localhost:8080` where you can modify the database schema and alter data.
 
 You can also run a version of the production images locally using `make runprod`.
