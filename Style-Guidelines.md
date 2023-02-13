@@ -77,6 +77,36 @@ class ClassName
 }
 ```
 
+When using the `#[SensitiveParameter]` attribute, it MUST be on a separate line:
+
+```php
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    public function sensitiveMethod(
+        #[SensitiveParameter]
+        string $someParameter,
+        #[SensitiveParameter]
+        object $object,
+    ): void {
+```
+
+```php
+<?php
+
+namespace Vendor\Package;
+
+class ClassName
+{
+    public function sensitiveMethod(
+        #[SensitiveParameter]
+        string $parameter,
+    ): bool {
+```
+
 ### Named Arguments
 When using named arguments for a function call, arrays MUST **not** be expanded. This preserves readability:
 
