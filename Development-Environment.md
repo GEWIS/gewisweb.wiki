@@ -12,7 +12,7 @@ Minimum required tools:
 
 And after installation:
 * `docker`
-* `docker-compose`
+* `docker compose` (should come with the installation of `docker`)
 * `git`
 * `make`
 
