@@ -121,12 +121,12 @@ $this->acl->allow(
 ```php
 #[OneToOne(
     targetEntity: CompanyLocalisedText::class,
-    cascade: ["persist", "remove"],
+    cascade: ['persist', 'remove'],
     orphanRemoval: true,
 )]
 #[JoinColumn(
-    name: "description_id",
-    referencedColumnName: "id",
+    name: 'description_id',
+    referencedColumnName: 'id',
     nullable: false,
 )]
 protected CompanyLocalisedText $description;
