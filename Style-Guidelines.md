@@ -3,35 +3,6 @@ To make sure the code stays clean and not everyone does things their own way, we
 ## PHP Standards Recommendations (PSR)
 [PSR](https://www.php-fig.org/)s are the de facto standard when it comes to programming in PHP. We follow [PSR-1](https://www.php-fig.org/psr/psr-1/) and [PSR-12](https://www.php-fig.org/psr/psr-12/) with some additional MUSTs.
 
-### Compound Namespaces (group_import)
-Compound namespaces MUST have a trailing comma:
-```php
-<?php
-
-use Doctrine\ORM\Mapping\{
-    Column,
-    Entity,
-    GeneratedValue,
-    Id,
-    JoinColumn,
-    ManyToOne,
-};
-```
-
-And the following would **not** be allowed:
-
-```php
-<?php
-
-use Doctrine\ORM\Mapping\{
-    Column,
-    Entity,
-    GeneratedValue,
-    Id,
-    JoinColumn,
-    ManyToOne};
-```
-
 ### Argument/Parameter Lists (trailing_comma_in_multiline)
 When argument/parameter lists are split across multiple lines they MUST have a trailing comma. This applies to function/method calls and declarations:
 
