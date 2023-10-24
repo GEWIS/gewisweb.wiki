@@ -36,10 +36,14 @@ You can now follow the rest of the steps under [Linux](#linux).
 Assuming you use Ubuntu, the steps are as follows:
 1. Update all packages by running `sudo apt update && sudo apt upgrade`
 2. Install Docker Engine for Ubuntu as described [here](https://docs.docker.com/engine/install/ubuntu/).
-    - If you are using Ubuntu >22.* you may need to fix legacy iptables and pin the IPv4 address of Packagist (ask Tom).
+    - If you are using Ubuntu >22.* you may need to fix legacy iptables:
+      ```
+      sudo update-alternatives --set iptables /usr/sbin/iptables-legacy
+      sudo update-alternatives --set ip6tables /usr/sbin/ip6tables-legacy
+      ```
 3. You must enable Docker BuildKit for better performance while building images as described [here](https://docs.docker.com/develop/develop-images/build_enhancements/#to-enable-buildkit-builds) (the second permanent option is preferred).
 4. It is recommended (but optional) to add yourself to the Docker user group by running `sudo usermod -aG docker <username>`. This way you don't have to insert `sudo` in front of all commands using Docker.
-5. Run `apt install make git`
+5. Run `sudo apt install make git`
 6. Clone this repository: `git clone git@github.com:gewis/gewisweb.git` *.
 
 The Docker daemon is not always active on a fresh startup, you can enable it via `sudo service docker start`.
