@@ -4,9 +4,9 @@ The repository contains a Makefile with many useful operations. Some are highlig
 # Development
 Clone the repository and copy `.env.dist` to `.env`, the contents of the environment file are passed to the Docker container. You should change `APP_ENV` to `development`, you can adjust the other environment variables as you wish.
 
-To run the development version you can use `make rundev`. This will rebuild the docker images with the changes you made and deploy these.
+To run the development version, you can use `make rundev`. This will rebuild the docker images with the changes you made and deploy these.
 
-After this you should run `./dockerexec ./orm orm:schema-tool:create` to build the database and you can generate testdata using the following commands:
+After this, you should run `make migration-up`, followed by entering the `Application\\Migrations\\Version20241020212355` migration to build the database.
 
 You can now access the test version of the website at `http://localhost:80`. You can also access PhpMyAdmin at `http://localhost:8080` where you can modify the database schema and alter data.
 
