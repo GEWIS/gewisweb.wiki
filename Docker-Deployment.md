@@ -6,7 +6,7 @@ Clone the repository and copy `.env.dist` to `.env`, the contents of the environ
 
 To run the development version, you can use `make rundev`. This will rebuild the docker images with the changes you made and deploy these.
 
-After this, you should run `make migration-migrate` to build the database.
+After this, you should run `./dockerexec ./orm orm:schema-tool:create` followed by `make migration-migrate` to build the database.
 
 You can now access the test version of the website at `http://localhost:80`. You can also access PhpMyAdmin at `http://localhost:8080` where you can modify the database schema and alter data.
 
